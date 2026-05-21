@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+  background: #0f1117;
+  color: #e2e8f0;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+/* footnote highlight */
+.footnote-anchor {
+  color: #818cf8;
+  font-weight: 600;
+}
+
+/* react flow */
+.react-flow__node {
+  border-radius: 8px;
+}
